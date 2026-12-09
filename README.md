@@ -4,7 +4,7 @@
 check out my website for plenty more details :) 
 https://rghanem.vercel.app/
 
-📫 feel free to reach me at **rghan086@uottawa.ca**
+📫 feel free to reach me at **rghan086@uottawa.ca** (fr/en/ar)
 
 <h3 align="left">Find me on:</h3>
 <p align="left">
