@@ -1,7 +1,7 @@
 <h1 align="center">hey! i'm raphaelle</h1>
 <h3 align="center">i'm a software engineering student from uOttawa.</h3>
 
-check out my website for plenty more details :) 
+check out my website for plenty more about me :) 
 https://rghanem.vercel.app/
 
 📫 feel free to reach me at **rghan086@uottawa.ca** (fr/en/ar)
